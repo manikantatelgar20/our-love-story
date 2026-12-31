@@ -1,0 +1,168 @@
+*{box-sizing:border-box} :root{--wine:#650d2a;--wine2:#7e1738;--cream:#fff8e9;--ink:#4b1a28;--pink:#efb8bd;--gold:#d9b982}body{margin:0;min-height:100vh;background:#f6eee0;color:var(--cream);font-family:'DM Sans',sans-serif;overflow-x:hidden}body:before{content:'♡ ✿ ♡ ✿ ♡ ✿ ♡ ✿ ♡ ✿ ♡ ✿ ♡ ✿';position:fixed;inset:0;color:#b98f79;opacity:.28;font-size:22px;letter-spacing:16px;line-height:52px;word-break:break-all;pointer-events:none;z-index:-1}.paper-frame{position:fixed;inset:8px;border:1px solid #d9c5a9;pointer-events:none;z-index:5}header{height:54px;display:flex;align-items:center;justify-content:space-between;padding:0 22px;color:var(--wine);max-width:760px;margin:auto}.tiny-brand{font-size:10px;letter-spacing:2px;font-weight:700}.sound-toggle{border:0;background:var(--wine);color:white;border-radius:50%;width:34px;height:34px;font-size:17px}main{width:min(100% - 34px,510px);margin:10px auto 32px}.screen{display:none;position:relative;min-height:calc(100svh - 110px);padding:34px 24px 28px;background:radial-gradient(ellipse at top,#861d40,var(--wine) 65%);border:5px solid #f2dcd0;outline:1px solid #c8a88f;box-shadow:0 12px 35px #4d172322;text-align:center;overflow:hidden}.screen.active{display:block;animation:appear .5s ease both}@keyframes appear{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}small{font-size:9px;letter-spacing:2px;font-weight:600}.screen h1,.screen h2{font-family:'Playfair Display',serif;font-weight:500;line-height:1.12;margin:17px 0 12px;font-size:clamp(30px,8vw,43px)}em{color:#f3c4c1;font-weight:500}.screen p{font-size:13px;line-height:1.7;color:#f4dfe0}.cover{display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:calc(100svh - 110px)}.cover-deco{color:#f3c7bd;letter-spacing:8px;margin-bottom:18px}.vinyl{width:190px;height:190px;border-radius:50%;margin:20px auto;background:repeating-radial-gradient(circle,#1c1820 0 2px,#302631 3px 5px,#15131a 6px 8px);display:grid;place-items:center;box-shadow:0 9px 22px #27061299;transform:rotate(-13deg)}.vinyl-label{width:75px;height:75px;border-radius:50%;background:#e9c9a6;color:var(--wine);display:grid;place-content:center;font-family:'Caveat';font-size:17px;line-height:1.05}.cover-foot{font-family:'Caveat';font-size:17px;color:#f0c4c4;margin-top:22px}.pill{border:1px solid #e9c8b8;border-radius:30px;background:#8b173b;color:white;padding:12px 22px;margin:22px auto 0;font:600 12px 'DM Sans';cursor:pointer;box-shadow:0 4px 10px #32081744}.pill.cream{background:var(--cream);color:var(--wine);margin-top:24px}.sub{margin:0 auto 24px;max-width:300px}.choice-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin:28px 0}.choice{min-height:145px;background:#7b1738;border:1px solid #b76a79;border-radius:12px;color:#fff3e7;padding:16px 8px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:7px;cursor:pointer;box-shadow:0 6px 14px #34071655}.choice span{font-size:30px}.choice b{font-family:'Playfair Display';font-size:16px}.choice small{font-size:9px;letter-spacing:.4px;color:#f0c5c6}.tiny-note{font-family:'Caveat';font-size:17px!important;color:#f1c7c3!important}.memory-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;text-align:left;margin-top:22px}.memory-card{background:#f8ead7;color:var(--ink);padding:9px 9px 12px;transform:rotate(var(--tilt,1deg));box-shadow:0 5px 13px #2b071b66}.memory-card:nth-child(even){--tilt:-2deg}.memory-card figure{margin:0}.memory-card img{width:100%;height:190px;object-fit:cover;display:block;cursor:pointer}.memory-card figcaption{font:13px 'Caveat';text-align:center;padding-top:6px}.month-label{font-size:9px;letter-spacing:1px;margin:1px 0 7px;font-weight:700}.memory-caption{font:16px 'Caveat'!important;color:var(--wine)!important;margin:6px 0 0!important}.player-card{background:#f4d9d1;color:var(--wine);padding:18px;border-radius:15px;max-width:330px;margin:20px auto;box-shadow:0 8px 22px #2a071c66}.player-art{height:150px;border-radius:9px;background:linear-gradient(145deg,#391727,#a84962);display:grid;place-items:center;color:#f8d7bd;font-size:76px;position:relative}.player-art span{position:absolute;right:15px;bottom:8px;font-size:25px}.track-title{font-weight:700;margin-top:13px}.track-sub{font-size:11px;margin:4px 0 12px}.player-card iframe{width:100%;height:190px;border:0;border-radius:8px}.envelope-art{font-size:64px;margin:18px}.envelope-art span{display:block;font:16px 'Caveat';color:#f6c8c6}.letter-paper{background:#f8eddb;color:#4c2530;text-align:left;padding:22px 19px;margin:12px 0 0;box-shadow:0 7px 18px #28051355;border:1px solid #d7bca2}.letter-head{font:italic 19px 'Playfair Display';border-bottom:1px solid #d4b89f;padding-bottom:9px;color:#8c2844}.letter-head span{float:right;font:9px 'DM Sans';letter-spacing:1px}.letter-paper p{font:16px/1.55 'Caveat';color:#57313b}.hand-sign{text-align:right!important;font-size:20px!important}.video-card{background:#f6e5d4;color:var(--wine);padding:12px;margin:20px auto;max-width:360px;border-radius:12px}.video-card video{width:100%;max-height:440px;background:#21151a}.video-card p{color:var(--wine);font-family:'Caveat';font-size:18px}.wish-notes{display:grid;gap:10px;margin:26px auto;max-width:270px}.wish-notes span{background:#f5e8d9;color:#682039;padding:10px;border-radius:8px;font:16px 'Caveat';transform:rotate(-1deg)}.wish-notes span:nth-child(2){transform:rotate(1deg)}.pixel-heart{font-size:70px;color:#f18caa;background:none;border:0;text-shadow:3px 3px #f9d4dc,-3px -3px #f9d4dc;cursor:pointer;animation:pulse 1.2s infinite}.wish-text{font-family:'Caveat';font-size:19px!important}#fireworks{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}footer{max-width:510px;margin:0 auto 30px;padding:0 10px;display:flex;justify-content:space-between;gap:8px;color:var(--wine);font-size:9px}footer button{border:0;background:none;color:var(--wine);font-weight:700}.floating-heart{position:fixed;bottom:-30px;color:#a92750;opacity:.65;pointer-events:none;animation:floatUp linear forwards;z-index:7}@keyframes floatUp{to{transform:translateY(-110vh) rotate(35deg);opacity:0}}@keyframes pulse{50%{transform:scale(1.15)}}.lightbox{position:fixed;inset:0;background:#180811ed;z-index:20;display:grid;place-items:center;padding:25px}.lightbox[hidden]{display:none}.lightbox img{max-width:90vw;max-height:85vh}.lightbox button{position:absolute;right:20px;top:15px;background:none;color:white;border:0;font-size:38px}@media(min-width:700px){main{width:510px}.screen{min-height:760px}.memory-card img{height:230px}}
+
+/* Slowly spinning vinyl record on the opening screen */
+.vinyl {
+  animation: vinyl-spin 8s linear infinite;
+  transform-origin: center center;
+  will-change: transform;
+}
+@keyframes vinyl-spin {
+  from { transform: rotate(0deg); }
+  to   { transform: rotate(360deg); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .vinyl { animation: none; }
+}
+
+
+/* Memory timeline: one spacious column for a cleaner scrapbook layout */
+.memory-grid {
+  grid-template-columns: minmax(0, 1fr);
+  max-width: 560px;
+  margin-left: auto;
+  margin-right: auto;
+  gap: 22px;
+}
+.memory-card {
+  width: 100%;
+}
+
+
+/* Responsive scrapbook: spacious two-column memories on desktop, one column on phones */
+@media (min-width: 900px) {
+  main {
+    width: min(100% - 64px, 900px);
+  }
+  .screen {
+    padding: 42px 54px 38px;
+    min-height: calc(100vh - 110px);
+  }
+  .memory-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    max-width: 780px;
+    gap: 24px;
+    align-items: start;
+  }
+  .memory-card {
+    width: 100%;
+  }
+  .memory-card img {
+    height: clamp(220px, 24vw, 320px);
+  }
+}
+@media (max-width: 899px) {
+  main {
+    width: min(100% - 24px, 560px);
+  }
+  .memory-grid {
+    grid-template-columns: minmax(0, 1fr);
+    max-width: 520px;
+    gap: 22px;
+  }
+  .memory-card img {
+    height: clamp(220px, 62vw, 360px);
+  }
+}
+
+
+/* One-column scrapbook layout on desktop, laptop and mobile */
+.memory-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) !important;
+  width: 100%;
+  max-width: 620px;
+  margin-left: auto;
+  margin-right: auto;
+  gap: 26px;
+  align-items: start;
+}
+.memory-card {
+  width: 100%;
+  max-width: 100%;
+}
+@media (min-width: 900px) {
+  main {
+    width: min(100% - 64px, 900px);
+  }
+  .screen {
+    padding-left: clamp(28px, 7vw, 90px);
+    padding-right: clamp(28px, 7vw, 90px);
+  }
+  .memory-grid {
+    grid-template-columns: minmax(0, 1fr) !important;
+    max-width: 620px;
+    gap: 30px;
+  }
+  .memory-card img {
+    height: clamp(300px, 38vw, 520px);
+  }
+}
+@media (max-width: 899px) {
+  main {
+    width: min(100% - 24px, 560px);
+  }
+  .memory-grid {
+    grid-template-columns: minmax(0, 1fr) !important;
+    max-width: 520px;
+    gap: 22px;
+  }
+  .memory-card img {
+    height: clamp(220px, 62vw, 360px);
+  }
+}
+
+/* Personal New Year message */
+.letter-paper p {
+  font-size: 18px;
+  line-height: 1.65;
+  overflow-wrap: anywhere;
+}
+.letter-paper p:first-of-type {
+  font-family: 'Playfair Display', serif;
+  font-weight: 600;
+  color: #8c2844;
+  font-size: 20px;
+}
+
+
+/* Tiny couple polaroids on the opening cover */
+.cover-polaroids {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 13px;
+  margin: 8px auto 4px;
+  position: relative;
+  z-index: 1;
+}
+.cover-polaroid {
+  width: 88px;
+  margin: 0;
+  padding: 5px 5px 8px;
+  background: #fff0dc;
+  box-shadow: 0 5px 14px #26071366;
+  transform: rotate(-7deg);
+}
+.cover-polaroid:nth-child(2) {
+  transform: translateY(-7px) rotate(3deg);
+}
+.cover-polaroid:nth-child(3) {
+  transform: rotate(7deg);
+}
+.cover-polaroid img {
+  display: block;
+  width: 100%;
+  height: 78px;
+  object-fit: cover;
+}
+.cover-polaroid figcaption {
+  color: #6a1832;
+  font: 12px 'Caveat', cursive;
+  text-align: center;
+  padding-top: 4px;
+}
+@media (max-width: 480px) {
+  .cover-polaroids { gap: 9px; }
+  .cover-polaroid { width: 75px; }
+  .cover-polaroid img { height: 66px; }
+}
