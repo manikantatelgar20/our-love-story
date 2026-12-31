@@ -167,14 +167,14 @@
   .cover-polaroid img { height: 66px; }
 }
 
-.new-year-greeting {
+.letter-paper .new-year-greeting {
     font-family: 'Caveat', cursive !important;
-    font-size: clamp(30px, 5vw, 42px) !important;
-    font-weight: 700;
+    font-size: clamp(32px, 5vw, 44px) !important;
+    font-weight: 700 !important;
     text-align: center !important;
     color: #a12d50 !important;
     line-height: 1.4 !important;
-    margin: 25px auto 35px !important;
     width: 100%;
-    letter-spacing: 1px;
+    margin: 25px auto 35px !important;
+    display: block;
 }
