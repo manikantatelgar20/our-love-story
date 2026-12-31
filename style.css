@@ -178,3 +178,70 @@
     margin: 25px auto 35px !important;
     display: block;
 }
+
+.welcome-popup {
+    position: fixed;
+    inset: 0;
+    z-index: 9999;
+    background: rgba(35, 5, 18, 0.92);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.welcome-card {
+    background: #fff0df;
+    color: #650d2a;
+    width: 100%;
+    max-width: 420px;
+    padding: 35px 25px;
+    text-align: center;
+    border: 3px solid #e7c6ad;
+    box-shadow: 0 10px 40px #0006;
+    border-radius: 12px;
+    animation: popupAppear .7s ease;
+}
+
+.welcome-heart {
+    font-size: 45px;
+    color: #a12d50;
+}
+
+.welcome-card h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 27px;
+}
+
+.welcome-card h3 {
+    font-family: 'Caveat', cursive;
+    font-size: 34px;
+    color: #a12d50;
+}
+
+.welcome-card p {
+    font-family: 'Caveat', cursive;
+    font-size: 21px;
+}
+
+.welcome-card button {
+    background: #790f35;
+    color: #fff0df;
+    border: 1px solid #d9a8a8;
+    border-radius: 30px;
+    padding: 14px 28px;
+    font-size: 15px;
+    cursor: pointer;
+    margin: 18px 0;
+}
+
+.welcome-card small {
+    display: block;
+    font-family: 'Caveat', cursive;
+    font-size: 17px;
+}
+
+@keyframes popupAppear {
+    from { opacity: 0; transform: scale(.85); }
+    to { opacity: 1; transform: scale(1); }
+}
